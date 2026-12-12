@@ -4,6 +4,9 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 ## projects! 
 <small>(all of them are in rust (<3))</small>
 
+> #### clube <small> done</small>
+> backend for clubcreate :D
+
 > #### navier <small>(started, not done)</small>
 > implimentation of SLAU2, HLLC, WENO5, SSP-RK3, Ghias–Mittal–Dong sharp-interface, Kawai–Larsson wall-modeled LES, NASA RP-1260 / RP-1232, MUSCL, SSP-RK2, block-structured AMR, abulated/curve-fit gas thermo, and demo models for classical fast, high-fidelity mabye and stuff :D.
 
