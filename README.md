@@ -4,7 +4,7 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 ## projects! 
 <small>(all of them are in rust (<3))</small>
 
-> #### clube <small> done</small>
+> #### clube <small> (done)</small>
 > backend for clubcreate :D
 
 > #### navier <small>(started, not done)</small>
