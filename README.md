@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hello!
+i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://hackati.me/advaitythegreatyy) and hack club. rust is my fav language :D (fight me).
 
-<!--
-**ViktoriusOnTop/ViktoriusOnTop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## projects! 
+<small>(all of them are in rust (<3))</small>
 
-Here are some ideas to get you started:
+> #### navier <small>(started, not done)</small>
+> implimentation of SLAU2, HLLC, WENO5, SSP-RK3, Ghias–Mittal–Dong sharp-interface, Kawai–Larsson wall-modeled LES, NASA RP-1260 / RP-1232, MUSCL, SSP-RK2, block-structured AMR, abulated/curve-fit gas thermo, and demo models for classical fast, high-fidelity mabye and stuff :D.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> #### xpbd <small>(not yet)</small>
+> uses [xpbd](https://www.google.com/search?q=xpbd&ie=UTF-8) and papers i havent decided yet to have fast and accurate damage
+
+> #### breakdown <small>(not yet)</small> <small>[*kaboom*]</small>
+> uses navier and xpbd to be a very high accuracy FDM with damage
+
+>#### bdlite <small>(not yet)</small>
+> uses navier and xpbd on easier settings to make a fast and accurate FDM with damage
+
+>#### flySOAR <small>(not yet)</small>
+> gamers would say this is the coolest but i think xpbd and navier are personally
+>
+> flysoar is a flight simulator. picture war thunder and kerbal space program mashed together. now take that and mash it with blender. now you got flysoar :D. flysoar is a blender based modeling program where you make your own planes and battle in long 10-50 hour war campaigns that you can obviously log of and do 1v1 - 10v10s and stuff, and money is obtained from making a cool plane and selling it or asking devs who will give you money :D. it uses bdlite and has realistic damage instead of lookup tables
+>
+> anti-pay to win practaces lol
+
+>#### SOAR studio <small>(not yet)</small>
+> soar studio is basically soar minus the game stuff and with bdlite subbed out for breakdown. its very accurate and is an educational engine for aviation students and stuff (once its done lol)
