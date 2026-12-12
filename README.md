@@ -1,5 +1,5 @@
 # Hello!
-i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://hackati.me/advaitythegreatyy) and hack club. rust is my fav language :D (fight me).
+i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://hackati.me/advaitythegreaty) and hack club. rust is my fav language :D (fight me).
 
 ## projects! 
 <small>(all of them are in rust (<3))</small>
