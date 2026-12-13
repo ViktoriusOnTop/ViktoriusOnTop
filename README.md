@@ -6,7 +6,7 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
   <img height="180em" src="https://streak-stats.demolab.com/?user=ViktoriusOnTop&theme=dark&hide_border=false&border_radius=4.5&locale=en&timezone=&short_numbers=false&date_format=&mode=daily&exclude_days=&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&background-type=solid&properties=background" alt="GitHub Contribution Graph" />
 </p>
 
-### currently cooking
+## currently cooking
 * grinding on **navier** (cfd solver in Rust)
 * open to chatting about rust, aerodynamics and anything else if it seems cool :D (viktor1us__ on discord, @advaitythegreaty on hack club slack, forgingdestiny687@gmail.com/advaitnair708@gmail.com for email!)
 
@@ -39,3 +39,4 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 
 >#### SOAR studio <small>(not yet)</small>
 > soar studio is basically soar minus the game stuff and with bdlite subbed out for breakdown. its very accurate and is an educational engine for aviation students and stuff (once its done lol)
+---
