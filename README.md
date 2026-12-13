@@ -17,7 +17,7 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 > [![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0CDMP69AQ5/repo/ViktoriusOnTop/navier)](https://github.com/ViktoriusOnTop/navier)
 
 > #### xpbd <small>(not yet)</small>
-> uses [xpbd](https://www.google.com/search?q=xpbd&ie=UTF-8) and papers i havent decided yet to have fast and accurate damage
+> uses [xpbd](https://www.duckduckgo.com/search?q=xpbd&ie=UTF-8) and papers i havent decided yet to have fast and accurate damage
 
 > #### breakdown <small>(not yet)</small> <small>[*kaboom*]</small>
 > uses navier and xpbd to be a very high accuracy FDM with damage
