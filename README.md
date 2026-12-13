@@ -5,6 +5,10 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
   <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=77139&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
 </p>
 
+### currently cooking
+* grinding on **navier** (cfd solver in Rust)
+* open to chatting about rust, aerodynamics and anything else if it seems cool :D (viktor1us__ on discord, @advaitythegreaty on hack club slack, forgingdestiny687@gmail.com/advaitnair708@gmail.com for email!
+
 ## projects! 
 <small>(all of them are in rust (<3))</small>
 
