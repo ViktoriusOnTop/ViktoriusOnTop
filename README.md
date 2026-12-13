@@ -12,7 +12,7 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 > backend for clubcreate :D
 
 > #### navier <small>(started, not done)</small>
-> implimentation of SLAU2, HLLC, WENO5, SSP-RK3, Ghias–Mittal–Dong sharp-interface, Kawai–Larsson wall-modeled LES, NASA RP-1260 / RP-1232, MUSCL, SSP-RK2, block-structured AMR, abulated/curve-fit gas thermo, and demo models for classical fast, high-fidelity mabye and stuff :D.
+> implementation of SLAU2, HLLC, WENO5, SSP-RK3, Ghias–Mittal–Dong sharp-interface, Kawai–Larsson wall-modeled LES, NASA RP-1260 / RP-1232, MUSCL, SSP-RK2, block-structured AMR, tabulated/curve-fit gas thermo, and demo models for classical fast, high-fidelity maybe and stuff :D.
 >
 > [![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0CDMP69AQ5/repo/ViktoriusOnTop/navier)](https://github.com/ViktoriusOnTop/navier)
 
@@ -28,9 +28,9 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 >#### flySOAR <small>(not yet)</small>
 > gamers would say this is the coolest but i think xpbd and navier are personally
 >
-> flysoar is a flight simulator. picture war thunder and kerbal space program mashed together. now take that and mash it with blender. now you got flysoar :D. flysoar is a blender based modeling program where you make your own planes and battle in long 10-50 hour war campaigns that you can obviously log of and do 1v1 - 10v10s and stuff, and money is obtained from making a cool plane and selling it or asking devs who will give you money :D. it uses bdlite and has realistic damage instead of lookup tables
+> flysoar is a flight simulator. picture war thunder and kerbal space program mashed together. now take that and mash it with blender. now you got flysoar :D. flysoar is a blender based modeling program where you make your own planes and battle in long 10-50 hour war campaigns that you can obviously log off and do 1v1 - 10v10s and stuff, and money is obtained from making a cool plane and selling it or asking devs who will give you money :D. we can also approve planes that we think are cool to let you get it for free. no, you cant buy money. it uses bdlite and has realistic damage instead of lookup tables.
 >
-> anti-pay to win practaces lol
+> anti-pay to win practices lol
 
 >#### SOAR studio <small>(not yet)</small>
 > soar studio is basically soar minus the game stuff and with bdlite subbed out for breakdown. its very accurate and is an educational engine for aviation students and stuff (once its done lol)
