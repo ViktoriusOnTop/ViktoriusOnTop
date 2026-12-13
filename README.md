@@ -1,6 +1,10 @@
 # Hello!
 i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://hackati.me/advaitythegreaty) and hack club. rust is my fav language :D (fight me).
 
+<p align="center">
+  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=77139&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
+</p>
+
 ## projects! 
 <small>(all of them are in rust (<3))</small>
 
@@ -9,6 +13,8 @@ i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://
 
 > #### navier <small>(started, not done)</small>
 > implimentation of SLAU2, HLLC, WENO5, SSP-RK3, Ghias–Mittal–Dong sharp-interface, Kawai–Larsson wall-modeled LES, NASA RP-1260 / RP-1232, MUSCL, SSP-RK2, block-structured AMR, abulated/curve-fit gas thermo, and demo models for classical fast, high-fidelity mabye and stuff :D.
+>
+> [![Hackatime](https://hackatime.hackclub.com/api/v1/badge/U0CDMP69AQ5/repo/ViktoriusOnTop/navier)](https://github.com/ViktoriusOnTop/navier)
 
 > #### xpbd <small>(not yet)</small>
 > uses [xpbd](https://www.google.com/search?q=xpbd&ie=UTF-8) and papers i havent decided yet to have fast and accurate damage
