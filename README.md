@@ -2,7 +2,8 @@
 i am viktorius (real name advait nair), advaitythegreaty on [hackatime](https://hackati.me/advaitythegreaty) and hack club. rust is my fav language :D (fight me).
 
 <p align="center">
-  <img src="https://github-readme-stats.hackclub.dev/api/wakatime?username=77139&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
+  <img height="180em" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=77139&api_domain=hackatime.hackclub.com&theme=dark&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8" alt="Hackatime Stats" />
+  <img height="180em" src="https://streak-stats.demolab.com/?user=ViktoriusOnTop&theme=dark&hide_border=false&border_radius=4.5&locale=en&timezone=&short_numbers=false&date_format=&mode=daily&exclude_days=&sections=total%2Ccurrent%2Clongest&card_width=495&card_height=195&type=svg&background-type=solid&properties=background" alt="GitHub Contribution Graph" />
 </p>
 
 ### currently cooking
